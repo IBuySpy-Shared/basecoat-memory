@@ -1,0 +1,38 @@
+site_name: BaseCoat Shared Memory
+site_url: https://ibuyspy-shared.github.io/basecoat-memory/
+repo_url: https://github.com/IBuySpy-Shared/basecoat-memory
+repo_name: IBuySpy-Shared/basecoat-memory
+docs_dir: docs
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: purple
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+  icon:
+    repo: fontawesome/brands/github
+markdown_extensions:
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+nav:
+  - Home: index.md
+  - Hot Index: hot-index.md
+  - Memory Domains: domains.md
+  - Contributing: contributing.md
+  - About: about.md
