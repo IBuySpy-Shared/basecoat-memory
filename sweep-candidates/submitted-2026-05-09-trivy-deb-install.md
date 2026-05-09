@@ -1,0 +1,26 @@
+---
+subject: "ci:trivy-deb-install"
+domain: "ci"
+source: "IBuySpy-Shared/gh-devops-runners"
+submitted: "2026-05-09T14:20:15Z"
+type: "active-submission"
+---
+
+## Fact
+
+Install Trivy via direct .deb download from GitHub releases, not the apt repo. The apt repo GPG key is intermittently unavailable causing CI failures.
+
+## Evidence
+
+https://github.com/IBuySpy-Shared/gh-devops-runners/blob/main/.github/workflows/sbom-vuln-scan.yml
+
+## Does NOT apply to
+
+<!-- Fill in before promoting: specific conditions where this pattern breaks down -->
+
+## Scope check
+
+- [ ] Applies broadly to this type of repo (not just one internal project)
+- [ ] Free of product names, internal system names, org-specific tooling
+- [ ] Has held true across ≥ 3 sprints or ≥ 2 similar incidents
+- [ ] Another team would change their behavior based on this
